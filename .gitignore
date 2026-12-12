@@ -1,2 +1,4 @@
 .DS*
 sat*.0.jpg
+*.copy.json
+*.copy.geojson
